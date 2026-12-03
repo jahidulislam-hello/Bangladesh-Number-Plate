@@ -3,14 +3,11 @@ __pycache__/
 .venv/
 venv/
 .env
-runs/
-dataset_yolo/
 archive/
 LP/
 number_Plate_raw/
 Test Image/
 train_image/
-*.pt
 *.onnx
 *.cache
 .Ultralytics/

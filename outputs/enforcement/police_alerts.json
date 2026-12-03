@@ -1,0 +1,44 @@
+[
+  {
+    "alert_id": "RAB-ALERT-2026-501",
+    "timestamp": "2026-11-23 14:31:35",
+    "priority": "CRITICAL - EMERGENCY INTERCEPT",
+    "crime_type": "STOLEN VEHICLE",
+    "case_no": "DMP-GULSHAN-FIR-2026/0419",
+    "hotlist_reason": "Stolen Toyota Prado from Gulshan-2; Armed robbery getaway car",
+    "location": "Gulshan-2 Circle Checkpoint",
+    "camera_id": "DMP-GUL-02",
+    "plate_bn": "ঢাকা মেট্রো-ঘ ১৫-২৪৬৮",
+    "plate_en": "DHAKA METRO-GHA 15-2468",
+    "vehicle_type": "SUV",
+    "owner_name": "Enamul Haque Chowdhury",
+    "direction_of_travel": "Heading Outbound towards Badda / Hatirjheel",
+    "assigned_patrol_units": [
+      "RAB-10 Headquarters Patrol",
+      "Gulshan-2 Circle Checkpoint Thana Mobile Patrol Unit",
+      "DMP Traffic Highway Intercept Team"
+    ],
+    "evidence_image_path": "C:\\AV\\bangladesh_number_plate_recognize\\outputs\\enforcement\\evidence\\evidence_20261123_143135_833338.jpg"
+  },
+  {
+    "alert_id": "RAB-ALERT-2026-502",
+    "timestamp": "2026-11-23 14:31:35",
+    "priority": "CRITICAL - EMERGENCY INTERCEPT",
+    "crime_type": "STOLEN VEHICLE",
+    "case_no": "DMP-MIRPUR-GD-2026/1842",
+    "hotlist_reason": "Hijacked CNG Auto-rickshaw reported at Mirpur Thana",
+    "location": "Gabtoli Highway Checkpoint, Dhaka",
+    "camera_id": "RAB-GAB-01",
+    "plate_bn": "ঢাকা মেট্রো-থ ১২-৩৪৯১",
+    "plate_en": "DHAKA METRO-THA 12-3491",
+    "vehicle_type": "CNG Auto-rickshaw",
+    "owner_name": "Abul Kashem",
+    "direction_of_travel": "Heading Westbound towards Aminbazar Bridge",
+    "assigned_patrol_units": [
+      "RAB-10 Headquarters Patrol",
+      "Gabtoli Highway Checkpoint Thana Mobile Patrol Unit",
+      "DMP Traffic Highway Intercept Team"
+    ],
+    "evidence_image_path": "C:\\AV\\bangladesh_number_plate_recognize\\outputs\\enforcement\\evidence\\evidence_20261123_143136_045085.jpg"
+  }
+]

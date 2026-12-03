@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart DMP & BRTA Automated Enforcement Dashboard</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-color: #f4f6f9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+        .header-bar { background: linear-gradient(135deg, #1b3a4b 0%, #006400 100%); color: white; padding: 25px 0; }
+        .stat-box { background: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); text-align: center; }
+        .stat-number { font-size: 2.2rem; font-weight: bold; }
+        .border-left-warning { border-left: 5px solid #ff9800 !important; }
+        .alert-card { border: 2px solid #dc3545; box-shadow: 0 4px 15px rgba(220,53,69,0.2); margin-bottom: 25px; }
+        .evidence-thumb { max-height: 200px; width: 100%; object-fit: cover; cursor: pointer; }
+        .sms-preview { font-family: monospace; font-size: 0.85rem; color: #333; }
+    </style>
+</head>
+<body>
+    <div class="header-bar shadow">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h2 class="mb-1">🇧🇩 Smart DMP & BRTA Traffic Command Center</h2>
+                    <p class="mb-0 text-light opacity-75">Automated ANPR Law Enforcement, Document Verification & RAB Crime Hotlist Intercept</p>
+                </div>
+                <div class="text-right">
+                    <span class="badge badge-success p-2">LIVE SYSTEM ONLINE</span><br>
+                    <small class="text-light">Current Date: 23 Nov 2026</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-4">
+        <!-- Stats Row -->
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <div class="text-muted small text-uppercase">Total Scanned Vehicles</div>
+                    <div class="stat-number text-primary">8</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <div class="text-muted small text-uppercase">E-Challans Issued</div>
+                    <div class="stat-number text-warning">6</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <div class="text-muted small text-uppercase">Total Fine Revenue</div>
+                    <div class="stat-number text-success">৳ 35,500</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <div class="text-muted small text-uppercase">Police / RAB Hotlist Intercepts</div>
+                    <div class="stat-number text-danger">2</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stolen / Wanted Hotlist Section -->
+        <h4 class="text-danger mb-3 font-weight-bold">🚨 Critical Police & RAB Hotlist Intercepts</h4>
+        <div class="card alert-card">
+            <div class="card-header bg-danger text-white">
+                <span class="badge badge-light">🚨 CRITICAL - EMERGENCY INTERCEPT</span>
+                <strong>STOLEN VEHICLE</strong>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-7">
+                        <h4 class="text-danger">ঢাকা মেট্রো-ঘ ১৫-২৪৬৮ <small class="text-muted">(DHAKA METRO-GHA 15-2468)</small></h4>
+                        <p><strong>Reason:</strong> Stolen Toyota Prado from Gulshan-2; Armed robbery getaway car</p>
+                        <p><strong>Police Case / FIR:</strong> <code>DMP-GULSHAN-FIR-2026/0419</code></p>
+                        <p><strong>Location:</strong> Gulshan-2 Circle Checkpoint <span class="badge badge-secondary">DMP-GUL-02</span></p>
+                        <p><strong>Direction:</strong> Heading Outbound towards Badda / Hatirjheel</p>
+                        <p><strong>Dispatched Units:</strong></p>
+                        <ul>
+                            <li>RAB-10 Headquarters Patrol</li><li>Gulshan-2 Circle Checkpoint Thana Mobile Patrol Unit</li><li>DMP Traffic Highway Intercept Team</li>
+                        </ul>
+                        <div class="alert alert-warning">
+                            <strong>ACTION REQUIRED:</strong> Intercept vehicle safely at downstream checkpoint. Do not engage single-handedly.
+                        </div>
+                    </div>
+                    <div class="col-md-5 text-center">
+                        <img src="evidence/evidence_20261123_143135_833338.jpg" class="img-fluid rounded border shadow-sm evidence-thumb" alt="Evidence">
+                        <small class="d-block text-muted mt-1">Snapshot: 2026-11-23 14:31:35</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card alert-card">
+            <div class="card-header bg-danger text-white">
+                <span class="badge badge-light">🚨 CRITICAL - EMERGENCY INTERCEPT</span>
+                <strong>STOLEN VEHICLE</strong>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-7">
+                        <h4 class="text-danger">ঢাকা মেট্রো-থ ১২-৩৪৯১ <small class="text-muted">(DHAKA METRO-THA 12-3491)</small></h4>
+                        <p><strong>Reason:</strong> Hijacked CNG Auto-rickshaw reported at Mirpur Thana</p>
+                        <p><strong>Police Case / FIR:</strong> <code>DMP-MIRPUR-GD-2026/1842</code></p>
+                        <p><strong>Location:</strong> Gabtoli Highway Checkpoint, Dhaka <span class="badge badge-secondary">RAB-GAB-01</span></p>
+                        <p><strong>Direction:</strong> Heading Westbound towards Aminbazar Bridge</p>
+                        <p><strong>Dispatched Units:</strong></p>
+                        <ul>
+                            <li>RAB-10 Headquarters Patrol</li><li>Gabtoli Highway Checkpoint Thana Mobile Patrol Unit</li><li>DMP Traffic Highway Intercept Team</li>
+                        </ul>
+                        <div class="alert alert-warning">
+                            <strong>ACTION REQUIRED:</strong> Intercept vehicle safely at downstream checkpoint. Do not engage single-handedly.
+                        </div>
+                    </div>
+                    <div class="col-md-5 text-center">
+                        <img src="evidence/evidence_20261123_143136_045085.jpg" class="img-fluid rounded border shadow-sm evidence-thumb" alt="Evidence">
+                        <small class="d-block text-muted mt-1">Snapshot: 2026-11-23 14:31:35</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- E-Challan Violations Section -->
+        <h4 class="text-dark mb-3 font-weight-bold">📋 Digital E-Challans Issued (DMP Traffic Division)</h4>
+        
+        <div class="card mb-3 shadow-sm border-left-warning">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="text-primary mb-1">ঢাকা মেট্রো-গ ১১-১২৩৪</h5>
+                        <div class="text-muted small">DHAKA METRO-GA 11-1234 | Private Car</div>
+                        <div class="mt-2">
+                            <span class="badge badge-pill badge-danger font-weight-bold p-2">Fine: BDT 5,000</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h6 class="text-dark font-weight-bold">ট্রাফিক সিগন্যাল অমান্য (লাল বাতি অতিক্রম)</h6>
+                        <div class="text-muted small mb-1">Traffic Light Violation (Red Light Jumping)</div>
+                        <div class="small"><strong>আইন:</strong> <code>সড়ক পরিবহন আইন ২০১৮ এর ৮৭ ও ৮৯ ধারা</code></div>
+                        <div class="small text-muted mt-1">📍 Farmgate Intersection, Dhaka (DMP-CAM-01) | 🕒 2026-11-23 14:31:34</div>
+                        <div class="sms-preview p-2 mt-2 bg-light rounded border">
+                            <small><strong>📱 SMS Sent to +8801711002233:</strong><br><em>"ডিএমপি ট্রাফিক ই-চালান বিজ্ঞপ্তি:
+গাড়ি: ঢাকা মেট্রো-গ ১১-১২৩৪
+অপরাধ: ট্রাফিক সিগন্যাল অমান্য (লাল বাতি অতিক্রম)
+আইন: সড়ক পরিবহন আইন ২০১৮ এর ৮৭ ও ৮৯ ধারা
+জরিমানা: 5,000 টাকা
+স্থান: Farmgate Intersection, Dhaka (DMP-CAM-01)
+চালান নং: DMP-ECH-2026-1001
+৭ দিনের মধ্যে bKash/Nagad বা নিকটস্থ ট্রাফিক অফিসে পরিশোধ করুন। - বাংলাদেশ পুলিশ / ডিএমপি"</em></small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="evidence/evidence_20261123_143134_954873.jpg" class="img-fluid rounded border evidence-thumb" alt="Violation">
+                        <small class="d-block text-muted mt-1">Challan: DMP-ECH-2026-1001</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 shadow-sm border-left-warning">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="text-primary mb-1">ঢাকা মেট্রো-গ ১৩-৫৬৭৮</h5>
+                        <div class="text-muted small">DHAKA METRO-GA 13-5678 | Private Car</div>
+                        <div class="mt-2">
+                            <span class="badge badge-pill badge-danger font-weight-bold p-2">Fine: BDT 3,000</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h6 class="text-dark font-weight-bold">উল্টো পথে গাড়ি চালানো (বিপজ্জনক ড্রাইভ)</h6>
+                        <div class="text-muted small mb-1">Wrong-Way Driving (Dangerous Driving)</div>
+                        <div class="small"><strong>আইন:</strong> <code>সড়ক পরিবহন আইন ২০১৮ এর ৮৯ ও ৯২(১) ধারা</code></div>
+                        <div class="small text-muted mt-1">📍 Shahbagh Inter-junction, Dhaka (DMP-CAM-04) | 🕒 2026-11-23 14:31:35</div>
+                        <div class="sms-preview p-2 mt-2 bg-light rounded border">
+                            <small><strong>📱 SMS Sent to +8801819334455:</strong><br><em>"ডিএমপি ট্রাফিক ই-চালান বিজ্ঞপ্তি:
+গাড়ি: ঢাকা মেট্রো-গ ১৩-৫৬৭৮
+অপরাধ: উল্টো পথে গাড়ি চালানো (বিপজ্জনক ড্রাইভ)
+আইন: সড়ক পরিবহন আইন ২০১৮ এর ৮৯ ও ৯২(১) ধারা
+জরিমানা: 3,000 টাকা
+স্থান: Shahbagh Inter-junction, Dhaka (DMP-CAM-04)
+চালান নং: DMP-ECH-2026-1002
+৭ দিনের মধ্যে bKash/Nagad বা নিকটস্থ ট্রাফিক অফিসে পরিশোধ করুন। - বাংলাদেশ পুলিশ / ডিএমপি"</em></small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="evidence/evidence_20261123_143135_166448.jpg" class="img-fluid rounded border evidence-thumb" alt="Violation">
+                        <small class="d-block text-muted mt-1">Challan: DMP-ECH-2026-1002</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 shadow-sm border-left-warning">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="text-primary mb-1">ঢাকা মেট্রো-গ ১৩-৫৬৭৮</h5>
+                        <div class="text-muted small">DHAKA METRO-GA 13-5678 | Private Car</div>
+                        <div class="mt-2">
+                            <span class="badge badge-pill badge-danger font-weight-bold p-2">Fine: BDT 10,000</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h6 class="text-dark font-weight-bold">মেয়াদোত্তীর্ণ বা অবৈধ ফিটনেস সনদ (Expired: 2025-10-10)</h6>
+                        <div class="text-muted small mb-1">Operating with Expired Fitness Certificate (Expired: 2025-10-10)</div>
+                        <div class="small"><strong>আইন:</strong> <code>সড়ক পরিবহন আইন ২০১৮ এর ২৫ ও ৭৫ ধারা</code></div>
+                        <div class="small text-muted mt-1">📍 Shahbagh Inter-junction, Dhaka (DMP-CAM-04) | 🕒 2026-11-23 14:31:35</div>
+                        <div class="sms-preview p-2 mt-2 bg-light rounded border">
+                            <small><strong>📱 SMS Sent to +8801819334455:</strong><br><em>"ডিএমপি ট্রাফিক ই-চালান বিজ্ঞপ্তি:
+গাড়ি: ঢাকা মেট্রো-গ ১৩-৫৬৭৮
+অপরাধ: মেয়াদোত্তীর্ণ বা অবৈধ ফিটনেস সনদ
+আইন: সড়ক পরিবহন আইন ২০১৮ এর ২৫ ও ৭৫ ধারা
+জরিমানা: 10,000 টাকা
+স্থান: Shahbagh Inter-junction, Dhaka (DMP-CAM-04)
+চালান নং: DMP-ECH-2026-1003
+৭ দিনের মধ্যে bKash/Nagad বা নিকটস্থ ট্রাফিক অফিসে পরিশোধ করুন। - বাংলাদেশ পুলিশ / ডিএমপি"</em></small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="evidence/evidence_20261123_143135_279177.jpg" class="img-fluid rounded border evidence-thumb" alt="Violation">
+                        <small class="d-block text-muted mt-1">Challan: DMP-ECH-2026-1003</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 shadow-sm border-left-warning">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="text-primary mb-1">ঢাকা মেট্রো-গ ১৩-৫৬৭৮</h5>
+                        <div class="text-muted small">DHAKA METRO-GA 13-5678 | Private Car</div>
+                        <div class="mt-2">
+                            <span class="badge badge-pill badge-danger font-weight-bold p-2">Fine: BDT 5,000</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h6 class="text-dark font-weight-bold">মেয়াদোত্তীর্ণ ট্যাক্স টোকেন (বকেয়া কর) (Expired: 2025-11-20)</h6>
+                        <div class="text-muted small mb-1">Expired Tax Token (Unpaid Road Tax) (Expired: 2025-11-20)</div>
+                        <div class="small"><strong>আইন:</strong> <code>সড়ক পরিবহন আইন ২০১৮ এর ২৬ ও ৭৬ ধারা</code></div>
+                        <div class="small text-muted mt-1">📍 Shahbagh Inter-junction, Dhaka (DMP-CAM-04) | 🕒 2026-11-23 14:31:35</div>
+                        <div class="sms-preview p-2 mt-2 bg-light rounded border">
+                            <small><strong>📱 SMS Sent to +8801819334455:</strong><br><em>"ডিএমপি ট্রাফিক ই-চালান বিজ্ঞপ্তি:
+গাড়ি: ঢাকা মেট্রো-গ ১৩-৫৬৭৮
+অপরাধ: মেয়াদোত্তীর্ণ ট্যাক্স টোকেন (বকেয়া কর)
+আইন: সড়ক পরিবহন আইন ২০১৮ এর ২৬ ও ৭৬ ধারা
+জরিমানা: 5,000 টাকা
+স্থান: Shahbagh Inter-junction, Dhaka (DMP-CAM-04)
+চালান নং: DMP-ECH-2026-1004
+৭ দিনের মধ্যে bKash/Nagad বা নিকটস্থ ট্রাফিক অফিসে পরিশোধ করুন। - বাংলাদেশ পুলিশ / ডিএমপি"</em></small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="evidence/evidence_20261123_143135_389409.jpg" class="img-fluid rounded border evidence-thumb" alt="Violation">
+                        <small class="d-block text-muted mt-1">Challan: DMP-ECH-2026-1004</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 shadow-sm border-left-warning">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="text-primary mb-1">ঢাকা মেট্রো-ব ১৪-৯৮৭৬</h5>
+                        <div class="text-muted small">DHAKA METRO-BA 14-9876 | Bus</div>
+                        <div class="mt-2">
+                            <span class="badge badge-pill badge-danger font-weight-bold p-2">Fine: BDT 2,500</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h6 class="text-dark font-weight-bold">বাস লেন / সংরক্ষিত লেনে অবৈধ প্রবেশ</h6>
+                        <div class="text-muted small mb-1">Bus Priority Lane Unauthorized Intrusion</div>
+                        <div class="small"><strong>আইন:</strong> <code>সড়ক পরিবহন আইন ২০১৮ এর ৮৭ ও ৯০ ধারা</code></div>
+                        <div class="small text-muted mt-1">📍 Mohakhali Bus Priority Corridor (DMP-CAM-07) | 🕒 2026-11-23 14:31:35</div>
+                        <div class="sms-preview p-2 mt-2 bg-light rounded border">
+                            <small><strong>📱 SMS Sent to +8801912556677:</strong><br><em>"ডিএমপি ট্রাফিক ই-চালান বিজ্ঞপ্তি:
+গাড়ি: ঢাকা মেট্রো-ব ১৪-৯৮৭৬
+অপরাধ: বাস লেন / সংরক্ষিত লেনে অবৈধ প্রবেশ
+আইন: সড়ক পরিবহন আইন ২০১৮ এর ৮৭ ও ৯০ ধারা
+জরিমানা: 2,500 টাকা
+স্থান: Mohakhali Bus Priority Corridor (DMP-CAM-07)
+চালান নং: DMP-ECH-2026-1005
+৭ দিনের মধ্যে bKash/Nagad বা নিকটস্থ ট্রাফিক অফিসে পরিশোধ করুন। - বাংলাদেশ পুলিশ / ডিএমপি"</em></small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="evidence/evidence_20261123_143135_624739.jpg" class="img-fluid rounded border evidence-thumb" alt="Violation">
+                        <small class="d-block text-muted mt-1">Challan: DMP-ECH-2026-1005</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 shadow-sm border-left-warning">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="text-primary mb-1">ঢাকা মেট্রো-থ ১২-৩৪৯১</h5>
+                        <div class="text-muted small">DHAKA METRO-THA 12-3491 | CNG Auto-rickshaw</div>
+                        <div class="mt-2">
+                            <span class="badge badge-pill badge-danger font-weight-bold p-2">Fine: BDT 10,000</span>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <h6 class="text-dark font-weight-bold">মেয়াদোত্তীর্ণ বা অবৈধ ফিটনেস সনদ (Expired: 2026-04-01)</h6>
+                        <div class="text-muted small mb-1">Operating with Expired Fitness Certificate (Expired: 2026-04-01)</div>
+                        <div class="small"><strong>আইন:</strong> <code>সড়ক পরিবহন আইন ২০১৮ এর ২৫ ও ৭৫ ধারা</code></div>
+                        <div class="small text-muted mt-1">📍 Gabtoli Highway Checkpoint, Dhaka (RAB-GAB-01) | 🕒 2026-11-23 14:31:35</div>
+                        <div class="sms-preview p-2 mt-2 bg-light rounded border">
+                            <small><strong>📱 SMS Sent to +8801678112233:</strong><br><em>"ডিএমপি ট্রাফিক ই-চালান বিজ্ঞপ্তি:
+গাড়ি: ঢাকা মেট্রো-থ ১২-৩৪৯১
+অপরাধ: মেয়াদোত্তীর্ণ বা অবৈধ ফিটনেস সনদ
+আইন: সড়ক পরিবহন আইন ২০১৮ এর ২৫ ও ৭৫ ধারা
+জরিমানা: 10,000 টাকা
+স্থান: Gabtoli Highway Checkpoint, Dhaka (RAB-GAB-01)
+চালান নং: DMP-ECH-2026-1006
+৭ দিনের মধ্যে bKash/Nagad বা নিকটস্থ ট্রাফিক অফিসে পরিশোধ করুন। - বাংলাদেশ পুলিশ / ডিএমপি"</em></small>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="evidence/evidence_20261123_143136_165574.jpg" class="img-fluid rounded border evidence-thumb" alt="Violation">
+                        <small class="d-block text-muted mt-1">Challan: DMP-ECH-2026-1006</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

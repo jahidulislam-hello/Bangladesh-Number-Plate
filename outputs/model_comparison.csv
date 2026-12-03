@@ -1,0 +1,6 @@
+rank,model,weights,epochs,imgsz,batch,device,train_seconds,precision,recall,mAP50,mAP50-95,best_weights
+1,YOLOv8n,yolov8n.pt,3,416,4,cpu,234.86,0.953074217495306,0.7751937984496124,0.8644888543301952,0.5192784379340029,C:\AV\bangladesh_number_plate_recognize\runs\detect\YOLOv8n\weights\best.pt
+2,YOLOv9t,yolov9t.pt,3,416,4,cpu,305.39,0.9621083521571717,0.7873371308320168,0.8634232710917225,0.5551090248802477,C:\AV\bangladesh_number_plate_recognize\runs\detect\YOLOv9t\weights\best.pt
+3,YOLOv5n,yolov5nu.pt,3,416,4,cpu,224.86,0.9254103570450923,0.7694206259816738,0.8587190150055521,0.5430723495468321,C:\AV\bangladesh_number_plate_recognize\runs\detect\YOLOv5n\weights\best.pt
+4,YOLOv10n,yolov10n.pt,3,416,4,cpu,269.95,0.9261398193589645,0.7776336758660172,0.8395030406839299,0.524969233431878,C:\AV\bangladesh_number_plate_recognize\runs\detect\YOLOv10n\weights\best.pt
+5,YOLO11n,yolo11n.pt,3,416,4,cpu,231.01,0.7673484493897234,0.7926191710486746,0.7405108158340231,0.46444288369243775,C:\AV\bangladesh_number_plate_recognize\runs\detect\YOLO11n\weights\best.pt

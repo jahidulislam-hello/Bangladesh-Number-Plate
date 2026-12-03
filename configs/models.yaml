@@ -1,0 +1,25 @@
+# Six models for Bangladesh license-plate detection comparison
+# All weights are Ultralytics pretrained checkpoints (nano/tiny for CPU friendliness)
+
+models:
+  - name: YOLOv5n
+    weights: yolov5nu.pt
+  - name: YOLOv8n
+    weights: yolov8n.pt
+  - name: YOLOv9t
+    weights: yolov9t.pt
+  - name: YOLOv10n
+    weights: yolov10n.pt
+  - name: YOLO11n
+    weights: yolo11n.pt
+  - name: RT-DETR-l
+    weights: rtdetr-l.pt
+
+train_defaults:
+  imgsz: 640
+  epochs: 50
+  batch: 8
+  patience: 15
+  workers: 2
+  seed: 42
+  project: runs/detect

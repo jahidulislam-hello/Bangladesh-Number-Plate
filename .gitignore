@@ -3,11 +3,6 @@ __pycache__/
 .venv/
 venv/
 .env
-archive/
-LP/
-number_Plate_raw/
-Test Image/
-train_image/
 *.onnx
 *.cache
 .Ultralytics/

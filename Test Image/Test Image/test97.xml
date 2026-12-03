@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Test Image</folder>
+	<filename>test97.jpg</filename>
+	<path>D:\Final project\Test Image\test97.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>3000</width>
+		<height>4000</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>test_image</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1434</xmin>
+			<ymin>2963</ymin>
+			<xmax>1943</xmax>
+			<ymax>3192</ymax>
+		</bndbox>
+	</object>
+</annotation>
